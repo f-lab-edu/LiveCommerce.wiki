@@ -1,1 +1,1 @@
-1
+[1](https://github.com/f-lab-edu/LiveCommerce/wiki/Use-case)
