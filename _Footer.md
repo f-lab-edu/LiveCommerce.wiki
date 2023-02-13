@@ -1,1 +1,0 @@
-[Use Case](https://github.com/f-lab-edu/LiveCommerce/wiki/Use-case)
