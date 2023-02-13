@@ -18,12 +18,12 @@
 ---
 - 작업예정입니다.
 
-### Payment
+### Inventory
 
 ---
 - 작업예정입니다.
 
-### Inventory
+### Payment
 
 ---
 - 작업예정입니다.
